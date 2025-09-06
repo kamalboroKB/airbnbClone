@@ -1,0 +1,38 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+
+.navbar{
+    display: flex;
+    justify-content: space-between;
+
+}
+
+.card_holder{
+    box-sizing: border-box;
+    height: 290px;
+    width: 100%;
+    background-color: aqua;
+    display: flex;
+    
+}
+
+
+.card{
+    box-sizing: border-box;
+    height: 278px;
+    width: 248px;
+    padding: 6px;
+    margin: 1px;
+    background-color: blueviolet;
+    display: flex;
+    justify-content: space-between;
+}
+
+.card_special{
+        width: 104px;
+        height: 26px;
+        background-color: antiquewhite;
+        border-radius: 50px;
+}
